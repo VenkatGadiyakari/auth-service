@@ -33,6 +33,7 @@ public class JwtUtil {
 
         return Jwts.builder()
                 .subject(userId.toString())
+                .claim("buyer_id", userId.toString())
                 .claim("email", email)
                 .claim("role", role)
                 .claim("type", "access")
